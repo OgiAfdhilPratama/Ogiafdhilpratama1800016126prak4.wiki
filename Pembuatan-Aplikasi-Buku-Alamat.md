@@ -20,3 +20,12 @@
 
 6.lalu di app.component.html masukan fungsi" seperti dibawah
 <img width="960" alt="115" src="https://user-images.githubusercontent.com/62319376/79059874-5ffdb080-7ca9-11ea-8171-82190e00d094.png">
+
+7.lalu di app.component.css masukan fungsi" seperti dibawah
+<img width="960" alt="116" src="https://user-images.githubusercontent.com/62319376/79059937-f5994000-7ca9-11ea-8e35-5148f3f53ed3.png">
+
+8.selanjutnya buat folder tambah-alamat dengan perintah ng g c tambah-alamat 
+<img width="960" alt="24" src="https://user-images.githubusercontent.com/62319376/79059999-5fb1e500-7caa-11ea-8497-6bc6aaa66dea.png">
+
+9.dan pada tambah-alamat.component.ts masukan coding dibawah ini
+<img width="960" alt="117" src="https://user-images.githubusercontent.com/62319376/79060035-c59e6c80-7caa-11ea-846f-e906a2887f29.png">
