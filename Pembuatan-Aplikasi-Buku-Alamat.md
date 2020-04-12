@@ -1,8 +1,22 @@
 # Langkah-Langkah Pembuatan Aplikasi Buku Alamat
 
-1.BUAT FOLDER buku-alamat via cmd/terminal ng new bukuu-alamat jika sudah tunggu selesai
+1.BUAT FOLDER buku-alamat via cmd/terminal **_ng new bukuu-alamat_** jika sudah tunggu selesai
 <img width="960" alt="0" src="https://user-images.githubusercontent.com/62319376/79059412-e1524480-7ca3-11ea-91f4-52bfd95fef83.png">
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/62319376/79059478-b6b4bb80-7ca4-11ea-86f1-742ce3dda9db.png">
 
-2. selanjutnya adalah ketik cd bukuu-alamat kemudian ketik ng serve untuk memanggil localhost:4200 pada cmd
+2.selanjutnya adalah ketik **_cd bukuu-alamat_** kemudian ketik **_ng serve_** untuk memanggil localhost:4200 pada cmd
 <img width="960" alt="3" src="https://user-images.githubusercontent.com/62319376/79059519-3fcbf280-7ca5-11ea-8e9b-9452ce0a7b54.png">
+
+3.setelah itu kita pasangkan template nya dengan perintah **_ng add @angular/material_** 
+<img width="960" alt="6" src="https://user-images.githubusercontent.com/62319376/79059618-3db66380-7ca6-11ea-8d92-0c5b37223a85.png">
+
+4.lalu di app.module.ts masukan codingan seperti gambar
+<img width="960" alt="111" src="https://user-images.githubusercontent.com/62319376/79059690-317ed600-7ca7-11ea-94d4-b978b69bdf98.png">
+<img width="960" alt="112" src="https://user-images.githubusercontent.com/62319376/79059721-92a6a980-7ca7-11ea-9008-aa32ace6202e.png">
+
+5.lalu di app.component.ts masukan fungsi" seperti dibawah
+<img width="960" alt="113" src="https://user-images.githubusercontent.com/62319376/79059819-8d962a00-7ca8-11ea-9075-1749e98d265a.png">
+<img width="960" alt="114" src="https://user-images.githubusercontent.com/62319376/79059833-b9b1ab00-7ca8-11ea-8bd8-35ad9003f137.png">
+
+6.lalu di app.component.html masukan fungsi" seperti dibawah
+<img width="960" alt="115" src="https://user-images.githubusercontent.com/62319376/79059874-5ffdb080-7ca9-11ea-8171-82190e00d094.png">
