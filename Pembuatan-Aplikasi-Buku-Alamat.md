@@ -1,6 +1,6 @@
 # Langkah-Langkah Pembuatan Aplikasi Buku Alamat
 
-1.BUAT FOLDER buku-alamat via cmd/terminal **_ng new bukuu-alamat_** jika sudah tunggu selesai
+1.BUAT FOLDER bukuu-alamat via cmd/terminal **_ng new bukuu-alamat_** jika sudah tunggu selesai
 <img width="960" alt="0" src="https://user-images.githubusercontent.com/62319376/79059412-e1524480-7ca3-11ea-91f4-52bfd95fef83.png">
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/62319376/79059478-b6b4bb80-7ca4-11ea-86f1-742ce3dda9db.png">
 
@@ -50,3 +50,34 @@
 
 16.pada **dialog-konfirmasi.html** kita isikan seperti dibawah
 <img width="960" alt="122" src="https://user-images.githubusercontent.com/62319376/79060283-802f6e80-7cad-11ea-9414-1cb5014b569f.png">
+
+17.lalu download folder** https://github.com/faridsurya/restapi_codeigniter3** setelah itu extract pada xampp/htdocs dan ubah nama folder extract menjadi **rest-api**
+<img width="960" alt="45" src="https://user-images.githubusercontent.com/62319376/79060327-f7650280-7cad-11ea-8bec-d82ceb92dd1d.png">
+
+18.Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal
+<img width="960" alt="48" src="https://user-images.githubusercontent.com/62319376/79060622-7c9de680-7cb1-11ea-89d8-7d07201cfa01.png">
+
+19.lalu codingan dibawah diisikan pada **api.service.ts**
+<img width="960" alt="123" src="https://user-images.githubusercontent.com/62319376/79060352-3abf7100-7cae-11ea-93ee-f529d801efb4.png">
+
+20.lalu jangan lupa akifkan **mysql dan apache di xampp**
+<img width="960" alt="124" src="https://user-images.githubusercontent.com/62319376/79060511-0e0c5900-7cb0-11ea-91fb-c401f2cb52c5.png">
+
+21.lalu kita lihat status kita apakah sudah ok atau tidak. untuk melihatnya ketik **http://localhost/rest-api/index.php/api/status**
+<img width="960" alt="126" src="https://user-images.githubusercontent.com/62319376/79060728-ccc97880-7cb2-11ea-9e72-eb04330472f4.png">
+
+21.lalu bikin database **buku_alamat** dengan tabel alamat dan sesuaikan kolom seperti ini di **localhost/phpmyadmin**
+<img width="960" alt="125" src="https://user-images.githubusercontent.com/62319376/79060549-8e32be80-7cb0-11ea-8a1b-869f0a8ba618.png">
+
+22.Setelah itu, kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada **application/config/database.php** dan isikan **buku_alamat** pada atribut database sesuai dengan nama database yang sudah kita buat
+<img width="960" alt="53" src="https://user-images.githubusercontent.com/62319376/79060765-4497a300-7cb3-11ea-9c04-269908292fc6.png">
+
+23.status data** ctrl+shift+i dan ctrl+r**
+<img width="960" alt="127" src="https://user-images.githubusercontent.com/62319376/79060888-5cbbf200-7cb4-11ea-9945-49ce7373d58e.png">
+
+24.jalankan perintah_** ng build --base-href ./ **_dan pindahkan folder **dist **ke** xampp/htdocs**, ubah nama folder dist menjadi **bukuu-alamat** agar bisa dijalan dibrowser
+<img width="960" alt="62" src="https://user-images.githubusercontent.com/62319376/79060938-e79cec80-7cb4-11ea-9d4f-19639d1d50b6.png">
+<img width="960" alt="63" src="https://user-images.githubusercontent.com/62319376/79060961-2a5ec480-7cb5-11ea-9ad5-8160f6224d6d.png">
+
+25.
+ 
