@@ -79,5 +79,26 @@
 <img width="960" alt="62" src="https://user-images.githubusercontent.com/62319376/79060938-e79cec80-7cb4-11ea-9d4f-19639d1d50b6.png">
 <img width="960" alt="63" src="https://user-images.githubusercontent.com/62319376/79060961-2a5ec480-7cb5-11ea-9ad5-8160f6224d6d.png">
 
-25.
- 
+25.lalu Akses melalui browser dengan alamat **localhost/bukuu-alamat**. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web
+ <img width="960" alt="64" src="https://user-images.githubusercontent.com/62319376/79061024-f041f280-7cb5-11ea-977b-c2f89afd2234.png">
+
+berikut adalah hasil pembuatan aplikasi buku alamat saya :
+
+1.Tambah alamat
+<img width="960" alt="128" src="https://user-images.githubusercontent.com/62319376/79061076-9988e880-7cb6-11ea-9fa3-037a7984ebe7.png">
+<img width="960" alt="129" src="https://user-images.githubusercontent.com/62319376/79061103-dead1a80-7cb6-11ea-9a23-0bb31083c3af.png">
+
+2.Detail alamat
+<img width="960" alt="130" src="https://user-images.githubusercontent.com/62319376/79061142-35b2ef80-7cb7-11ea-8199-62ac36000456.png">
+
+3.Edit alamat
+<img width="960" alt="131" src="https://user-images.githubusercontent.com/62319376/79061177-a3f7b200-7cb7-11ea-9f4e-5ca48d7e35d9.png">
+
+4.Setelah di edit alamat
+<img width="960" alt="132" src="https://user-images.githubusercontent.com/62319376/79061181-a65a0c00-7cb7-11ea-8ee6-0684926e5197.png">
+
+5.Hapus alamat
+<img width="960" alt="133" src="https://user-images.githubusercontent.com/62319376/79061219-fcc74a80-7cb7-11ea-9d4e-1a119034c88e.png">
+
+6. setelah hapus alamat
+<img width="960" alt="134" src="https://user-images.githubusercontent.com/62319376/79061221-ff29a480-7cb7-11ea-8a63-8bfd45a7bc67.png">
